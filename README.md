@@ -69,10 +69,10 @@ The main physical components of this layout are:
 ---
 
 ## Further Simulation and Analysis
-- Set the DCF length to 0 and run the simulation again.  
-- Record similar measurements for comparison.  
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 131205" src="https://github.com/user-attachments/assets/72322cc7-dfd9-4fcb-aab9-1875621ab83e" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 083215" src="https://github.com/user-attachments/assets/2cacb970-1736-4e6e-83fd-720b0278b605" />
 
----
+
 
 ## Conclusions
 Discuss the effectiveness of dispersion-compensating fiber and the ability of the calculations to engineer a viable system.
